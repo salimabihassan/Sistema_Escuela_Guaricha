@@ -214,5 +214,5 @@ Sistema educativo para fines de demostración y aprendizaje.
 
 **Versión**: 2.0  
 **Compatibilidad**: PHP 4.x/5.x  
-**Fecha**: Octubre 2025  
+**Fecha**: Enero 2014  
 **Estado**: Mejorado para repositorio
